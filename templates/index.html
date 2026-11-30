@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Friendly Bot | B. Praveen Raj</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- HEADER -->
+        <header class="app-header">
+
+            <div class="brand">
+                <div class="bot-logo">🤖</div>
+
+                <div class="brand-text">
+                    <h1>Friendly Bot</h1>
+                    <p>Your friendly AI companion</p>
+                </div>
+            </div>
+
+            <div class="creator">
+                Created by <span>B. Praveen Raj</span>
+            </div>
+
+        </header>
+
+
+        <!-- CHAT AREA -->
+        <main class="chat-container" id="chat-box">
+
+            <div class="welcome-message">
+                <div class="welcome-icon">🤖</div>
+
+                <h2>Hello! Welcome to Friendly Bot</h2>
+
+                <p>
+                    I'm here to help you with questions,
+                    learning, coding and everyday tasks.
+                </p>
+
+                <p class="welcome-hint">
+                    Type a message below to get started!
+                </p>
+            </div>
+
+        </main>
+
+
+        <!-- INPUT AREA -->
+        <footer class="input-section">
+
+            <form id="chat-form" class="input-wrapper">
+
+                <input
+                    type="text"
+                    id="user-input"
+                    placeholder="Message Friendly Bot..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" id="send-btn">
+                    Send ➤
+                </button>
+
+            </form>
+
+            <p class="footer-text">
+                Friendly Bot • Created by B. Praveen Raj
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <!-- CHAT JAVASCRIPT -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
